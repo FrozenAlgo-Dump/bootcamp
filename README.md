@@ -1,70 +1,26 @@
-# Python Bootcamp — Assignments & Projects
+# Python & AI Bootcamp — Assignments & Projects
 
-Welcome to my Python Bootcamp repository!
+Organized repository of my Python, Machine Learning, Deep Learning, and NLP learning journey.
 
-This repository contains my assignments, coding exercises, and practical projects completed during my Python and Machine Learning learning journey.
+## 📁 Structure
 
-I'm using this repository to document my progress, practice problem-solving, and build hands-on experience with Python and data analysis.
+```
+01_Python_Foundations/          → Python basics, OOP, Day 1–6 notebooks
+02_Machine_Learning/            → Web scraping, EDA, Classification, Assignment 2
+03_Deep_Learning/               → Tensors, Neurons, Training Networks, MNIST
+04_NLP_and_Transformers/        → Word2Vec, Attention, Transformers, BPE, Assignment 3
+05_Quizzes_and_Solutions/       → Quiz solutions
+06_Product_Build/               → 15-Workday Product Build Guide
+_archive/                       → Old versions & zip backups
+```
 
-## 📁 Repository Structure
+## Topics Covered
 
-### Assignment 1 — Python Programming
+- **Python Foundations**: Strings, Loops, Lists, Dictionaries, OOP, Inheritance
+- **Machine Learning**: Web Scraping, Sentiment Analysis, Decision Trees, SVM
+- **Deep Learning**: Tensors, Activation Functions, Backpropagation, CNN basics
+- **NLP & Transformers**: Word2Vec, GloVe, BPE Tokenizer, Self-Attention, Transformers
 
-A collection of seven Python programming problems covering different programming concepts.
+## Tools
 
-**Topics covered:**
-- Strings and character manipulation
-- Loops and conditional statements
-- Lists, sets, and dictionaries
-- Input validation
-- Object-oriented programming
-- Classes, inheritance, and methods
-- Problem-solving and logical thinking
-
-**Files:** `problem1.py` to `problem7.py`
-
-### Assignment 2 — Web Scraping, Data Analysis & Machine Learning
-
-A practical assignment involving data collection, exploratory data analysis, and machine learning.
-
-**Projects included:**
-
-**1. Steam Review Scraper**
-- Collected game reviews using the Steam Community website.
-- Processed review text and metadata.
-- Saved collected reviews to CSV.
-
-**2. Text Analysis & Sentiment Classification**
-- Cleaned and explored review data.
-- Used text vectorization techniques.
-- Built Naive Bayes sentiment classification models.
-- Compared standard and balanced models.
-
-**3. Hockey Data Scraper**
-- Collected hockey team statistics across multiple seasons.
-- Saved the scraped data to CSV.
-
-**4. Hockey Exploratory Data Analysis**
-- Analyzed team performance and scoring statistics.
-- Created visualizations and correlation analysis.
-
-**5. Decision Tree vs SVM**
-- Built and evaluated two classification models.
-- Compared model accuracy and F1 scores.
-- Visualized decision boundaries.
-- Tested different model parameters.
-
-**Technologies used:** Python, Pandas, NumPy, Matplotlib, Seaborn, BeautifulSoup, Scikit-learn, Requests, and Jupyter Notebook.
-
-## 🛠 Tools
-
-- Python
-- Google Colab / Jupyter Notebook
-- Git & GitHub
-- VS Code
-
-## 🎯 Purpose
-
-This repository is a record of my learning progress. I will continue adding assignments and projects as I develop my Python, data analysis, and machine learning skills.
-
-More projects coming soon!
+Python · Jupyter / Google Colab · Pandas · Scikit-learn · PyTorch / TensorFlow · BeautifulSoup · Git
